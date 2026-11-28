@@ -7,6 +7,15 @@ body {
     color: #334155; /* slate-700 */
 }
 
+html[lang="ja"] body {
+    font-family: 'Noto Sans JP', 'Yu Gothic', 'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+    font-weight: 500;
+}
+
+html[lang="ja"] .font-light {
+    font-weight: 400;
+}
+
 /* 简单的过渡效果 */
 a, button {
     transition: all 0.3s ease-in-out;

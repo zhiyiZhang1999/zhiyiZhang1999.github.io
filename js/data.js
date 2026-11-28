@@ -7,7 +7,7 @@ window.portfolioData = {
             bio: "我目前在日本阿自倍尔株式会社担任边缘 AI 工程师，专注于在边缘设备上部署和优化人工智能算法，涉及人体姿态估计、机器人技术、异常检测（基于图像与时间序列传感器数据）及嵌入式智能系统。我具备强化学习、模仿学习、模型加速以及基于 ROS2 和 Isaac Sim 的仿真到现实部署经验。我致力于连接人工智能算法与真实工业应用，开发高效、可靠且可部署的智能系统。",
             avatar: "images/avatar.jpeg",
             email: "zhiyizhang1999@outlook.com",
-            github: "https://zhiyizhang.github.io/",
+            github: "https://zhiyizhang1999.github.io/",
             linkedin: "www.linkedin.com/in/zhiyi-zhang-464780279"
         },
         education: [
@@ -112,7 +112,7 @@ window.portfolioData = {
             bio: "I am currently working as an Edge AI Engineer at Azbil Corporation in Japan. My work focuses on deploying and optimizing AI algorithms on edge devices, including human pose estimation, robotics, anomaly detection based on image and time-series sensor data, and embedded intelligence systems. I have experience in reinforcement learning, imitation learning, model acceleration, and sim-to-real deployment using ROS2 and Isaac Sim. My goal is to bridge AI algorithms and real-world industrial applications by developing efficient, reliable, and deployable intelligent systems.",
             avatar: "images/avatar.jpeg",
             email: "zhiyizhang1999@outlook.com",
-            github: "https://zhiyizhang.github.io/",
+            github: "https://zhiyizhang1999.github.io/",
             linkedin: "www.linkedin.com/in/zhiyi-zhang-464780279"
         },
         education: [
@@ -258,7 +258,7 @@ window.portfolioData = {
             bio: "現在、日本のアズビル株式会社でエッジAIエンジニアとして勤務しています。エッジデバイス上でAIアルゴリズムを実装・最適化しており、人体姿勢推定、ロボティクス、画像および時系列センサーデータに基づく異常検知、組込み知能システムに取り組んでいます。強化学習、模倣学習、モデル高速化に加え、ROS2とIsaac Simを用いたシミュレーションから実機への展開経験があります。効率的で信頼性が高く、実運用可能な知能システムの開発を通じ、AIアルゴリズムと現実の産業応用をつなぐことを目指しています。",
             avatar: "images/avatar.jpeg",
             email: "zhiyizhang1999@outlook.com",
-            github: "https://zhiyizhang.github.io/",
+            github: "https://zhiyizhang1999.github.io/",
             linkedin: "www.linkedin.com/in/zhiyi-zhang-464780279"
         },
         education: [

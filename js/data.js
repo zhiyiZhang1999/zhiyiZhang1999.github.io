@@ -56,7 +56,7 @@ window.portfolioData = {
                 ]
             },
             {
-                title: "低成本机器人 AI 开发",
+                title: "低成本机器人 AI 验证、开发与部署",
                 year: "2025.04 - 至今",
                 description: [
                     "基于 Isaac Sim、Isaac Lab 和 ROS2 开发模仿学习与强化学习流程。",
@@ -66,12 +66,11 @@ window.portfolioData = {
                 ]
             },
             {
-                title: "工业异常检测",
+                title: "工业异常检测模型开发",
                 year: "2026.01 - 至今",
                 description: [
-                    "基于压铸制造数据开发轻量级异常检测模型。",
-                    "针对边缘设备部署优化模型。",
-                    "分析模型输出特征与制造流程之间的关联。"
+                    "使用时间序列传感器数据和图像数据开发轻量级异常检测模型。",
+                    "针对边缘设备部署优化模型。"
                 ]
             }
         ],
@@ -164,7 +163,7 @@ window.portfolioData = {
             },
 
             {
-                title: "Low-Cost Robot AI Development",
+                title: "Validation, Development, and Deployment of Low-Cost Robot AI",
                 year: "2025.04 - Present",
                 description: [
                     "Developed imitation learning and reinforcement learning pipelines using Isaac Sim, Isaac Lab, and ROS2.",
@@ -175,12 +174,11 @@ window.portfolioData = {
             },
 
             {
-                title: "Industrial Anomaly Detection",
+                title: "Industrial Anomaly Detection Model Development",
                 year: "2026.01 - Present",
                 description: [
-                    "Developed lightweight anomaly detection models on die-casting manufacturing data.",
-                    "Optimized models for edge deployment.",
-                    "Analyzed feature relationships between model outputs and manufacturing processes."
+                    "Developed lightweight anomaly detection models using time-series sensor and image data.",
+                    "Optimized models for edge deployment."
                 ]
             }
         ],
@@ -255,7 +253,7 @@ window.portfolioData = {
     },
     ja: {
         personal: {
-            name: "Zhiyi Zhang",
+            name: "チョウ シイツ",
             title: "エッジAIエンジニア",
             bio: "現在、日本のアズビル株式会社でエッジAIエンジニアとして勤務しています。エッジデバイス上でAIアルゴリズムを実装・最適化しており、人体姿勢推定、ロボティクス、画像および時系列センサーデータに基づく異常検知、組込み知能システムに取り組んでいます。強化学習、模倣学習、モデル高速化に加え、ROS2とIsaac Simを用いたシミュレーションから実機への展開経験があります。効率的で信頼性が高く、実運用可能な知能システムの開発を通じ、AIアルゴリズムと現実の産業応用をつなぐことを目指しています。",
             avatar: "images/avatar.jpeg",
@@ -298,7 +296,7 @@ window.portfolioData = {
         ],
         projects: [
             {
-                title: "人体センシングシステムの開発",
+                title: "人センシングシステム開発",
                 year: "2024.12 - 2025.11",
                 description: [
                     "姿勢検出用の独自データセットを構築。",
@@ -309,7 +307,7 @@ window.portfolioData = {
                 ]
             },
             {
-                title: "低コストロボットAIの開発",
+                title: "低コストロボットAIの検証・開発・導入",
                 year: "2025.04 - 現在",
                 description: [
                     "Isaac Sim、Isaac Lab、ROS2を用いた模倣学習・強化学習パイプラインを開発。",
@@ -319,12 +317,11 @@ window.portfolioData = {
                 ]
             },
             {
-                title: "産業用異常検知",
+                title: "産業用異常検知モデル開発",
                 year: "2026.01 - 現在",
                 description: [
-                    "ダイカスト製造データを用いた軽量な異常検知モデルを開発。",
+                    "時系列センサデータや画像データを用いた軽量な異常検知モデルを開発。",
                     "エッジデバイスへの導入に向けてモデルを最適化。",
-                    "モデル出力の特徴と製造工程の関係を分析。"
                 ]
             }
         ],
@@ -361,7 +358,7 @@ window.portfolioData = {
     // 静态多语言配置 (UI文字)
     i18n: {
         zh: {
-            nav_about: "关于我",
+            nav_about: "About Me",
             nav_education: "教育背景",
             nav_experience: "工作经历",
             nav_projects: "项目经历",

@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     const fullData = window.portfolioData;
-    const languages = ['zh', 'en', 'ja'];
-    const storedLang = localStorage.getItem('portfolio_lang');
+    const languages = ['en', 'ja', 'zh'];
+    const storedLang = localStorage.getItem('portfolio_lang_v2');
     let currentLang = languages.includes(storedLang) ? storedLang : 'en';
     const langSelector = document.getElementById('lang-toggle');
 
@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     langSelector.addEventListener('change', () => {
         currentLang = langSelector.value;
-        localStorage.setItem('portfolio_lang', currentLang);
+        localStorage.setItem('portfolio_lang_v2', currentLang);
         renderPage(currentLang);
     });
 });

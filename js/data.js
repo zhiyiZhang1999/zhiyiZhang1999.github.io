@@ -2,248 +2,243 @@ window.portfolioData = {
     // 中文数据
     zh: {
         personal: {
-            name: "王玥",
-            title: "", // 原值："AI 工程师 / 研究者"（如需加回，恢复此字符串即可）
-            bio: "当前博士生在读，研究兴趣领域为具身智能。我硕士毕业于上海交通大学人工智能专业。曾在华为担任工程师，主要从事基于昇腾硬件的推理引擎开发和模型性能调优工作。目前发表了多篇顶级AI会议论文，累计被引用达575次（h-index: 5）。我致力于探索和设计更高效、更具硬件亲和性且泛化能力卓越的基础模型与智能体系统。",
+            name: "Zhiyi Zhang",
+            title: "边缘 AI 工程师",
+            bio: "我目前在日本阿自倍尔株式会社担任边缘 AI 工程师，专注于在边缘设备上部署和优化人工智能算法，涉及人体感知、姿态估计、机器人、异常检测及嵌入式智能系统。我具备强化学习、模仿学习、模型加速以及基于 ROS2 和 Isaac Sim 的仿真到现实部署经验。我致力于连接人工智能算法与真实工业应用，开发高效、可靠且可部署的智能系统。",
             avatar: "images/avatar.jpg",
-            email: "nomewang@outlook.com",
-            github: "https://github.com/nomewang",
-            googleScholar: "https://scholar.google.com/citations?user=kxpuv3YAAAAJ&hl=en"
+            email: "zhiyizhang1999@outlook.com",
+            github: "",
+            linkedin: "www.linkedin.com/in/zhiyi-zhang-464780279"
         },
         education: [
             {
-                degree: "计算机科学与技术 博士研究生",
-                institution: "清华大学",
-                year: "2026.08 - 至今",
-                description: "研究方向：具身智能。"
-            },
-            {
-                degree: "人工智能 硕士",
+                degree: "电子信息硕士",
                 institution: "上海交通大学",
                 year: "2021.09 - 2024.03",
-                description: "研究方向：多模态学习、参数高效微调。"
+                description: ""
             },
             {
-                degree: "地理信息科学 学士",
-                institution: "中山大学",
+                degree: "电子信息工程学士（日语强化方向）",
+                institution: "吉林大学",
                 year: "2017.09 - 2021.06",
-                description: ""
+                description: "日语强化方向"
             }
         ],
         experience: [
             {
-                role: "工程师",
-                company: "华为",
-                year: "2024.04 - 2026.06",
+                role: "边缘 AI / 具身智能工程师",
+                company: "阿自倍尔株式会社",
+                year: "2024.04 - 至今",
                 achievements: [
-                    "负责基于昇腾NPU的大模型推理引擎的开发与性能优化。作为模块MDE（Module Design Engineer），主导并参与了多项核心竞争力特性的设计与开发落地。",
-                    "推出基于大规模AI服务器集群的并行推理方案，结合多种并行策略（DP/EP/TP/局部TP/CP等）充分利用算力、内存及多卡通信带宽，极致优化推理吞吐与时延。",
-                    "主导多种先进 Attention 架构（如 MLA, DSA, NSA, GQA 等）在昇腾硬件上的部署落地与深度性能优化，显著提升主流开源大模型的推理效率。"
-                ]
-            },
-            {
-                role: "算法实习生",
-                company: "腾讯",
-                year: "2022.01 - 2023.01",
-                achievements: [
-                    "负责工业视觉质检与人脸表征学习方向的前沿算法研究，提出多模态混合融合异常检测与高质量人脸表征框架，相关成果发表于 CVPR 2023 及 ACM MM 2023，并成功应用于公司商业项目，共产出 2 篇顶会论文及 2 项专利。"
+                    "开发面向边缘设备和工业智能系统的人工智能算法。",
+                    "为低成本机器人平台设计并部署强化学习与模仿学习方案。",
+                    "开展工业数据分析与异常检测项目。",
+                    "针对资源受限硬件优化深度学习模型，实现实时推理。"
                 ]
             }
         ],
-        publications: [
+        projects: [
             {
-                title: "Multimodal industrial anomaly detection via hybrid fusion",
-                authors: "Y Wang, J Peng, J Zhang, R Yi, Y Wang, C Wang",
-                venue: "Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, 2023",
-                link: "https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Multimodal_Industrial_Anomaly_Detection_via_Hybrid_Fusion_CVPR_2023_paper.html",
-                pdf: "#"
+                title: "人体感知系统开发",
+                year: "2024.12 - 2025.11",
+                description: [
+                    "构建用于姿态检测的定制数据集。",
+                    "通过 TensorRT 优化将推理速度提升 66.6%。",
+                    "与基于 YOLO 的方案相比，误检率降低 12.9%。",
+                    "在阿自倍尔藤泽技术中心成功部署并验证系统。",
+                    "实现与 HVAC 自动控制系统的集成。"
+                ]
             },
             {
-                title: "M3dm-nr: Rgb-3d noisy-resistant industrial anomaly detection via multimodal denoising",
-                authors: "C Wang, H Zhu, J Peng, Y Wang, R Yi, Y Wu, L Ma, J Zhang",
-                venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2025",
-                link: "https://ieeexplore.ieee.org/document/10834789/",
-                pdf: "#"
+                title: "低成本机器人 AI 开发",
+                year: "2025.04 - 至今",
+                description: [
+                    "基于 Isaac Sim、Isaac Lab 和 ROS2 开发模仿学习与强化学习流程。",
+                    "在电子元件分拣任务中实现 95% 的成功率。",
+                    "针对机器人操作任务开展仿真到现实迁移。",
+                    "成功将训练得到的策略部署至真实机器人系统。"
+                ]
             },
             {
-                title: "Toward high quality facial representation learning",
-                authors: "Y Wang, J Peng, J Zhang, R Yi, L Liu, Y Wang, C Wang",
-                venue: "Proceedings of the 31st ACM International Conference on Multimedia, 2023",
-                link: "https://dl.acm.org/doi/abs/10.1145/3581783.3611843",
-                pdf: "#",
-                code: "https://github.com/nomewang/MCF"
-            },
-            {
-                title: "Ctlgan: Few-shot artistic portraits generation with contrastive transfer learning",
-                authors: "Y Wang, R Yi, L Li, Y Tai, C Wang, L Ma",
-                venue: "arXiv preprint arXiv:2203.08612, 2022",
-                link: "https://arxiv.org/abs/2203.08612",
-                pdf: "#"
-            },
-            {
-                title: "Dropout mixture low-rank adaptation for visual parameters-efficient fine-tuning",
-                authors: "Z Fang, Y Wang, R Yi, L Ma",
-                venue: "European Conference on Computer Vision, 2024",
-                link: "https://link.springer.com/chapter/10.1007/978-3-031-72995-9_22",
-                pdf: "#"
-            },
-            {
-                title: "AttentionPainter: an efficient and adaptive stroke predictor for scene painting",
-                authors: "Y Tang, Y Wang, T Hu, R Yi, X Tan, L Ma, YK Lai, PL Rosin",
-                venue: "IEEE Transactions on Visualization and Computer Graphics, 2025",
-                link: "https://ieeexplore.ieee.org/document/10834790",
-                pdf: "#"
+                title: "工业异常检测",
+                year: "2026.01 - 至今",
+                description: [
+                    "基于压铸制造数据开发轻量级异常检测模型。",
+                    "针对边缘设备部署优化模型。",
+                    "分析模型输出特征与制造流程之间的关联。"
+                ]
             }
         ],
-        awards: [
+        skills: {
+            languages: ["日语", "英语", "中文"],
+            programming: ["Python", "C#", "嵌入式 C"],
+            frameworks: ["PyTorch", "TensorFlow", "ONNX Runtime", "TensorRT"],
+            robotics: ["ROS2", "Isaac Sim", "Isaac Lab"],
+            tools: ["Linux", "Git", "图像处理"],
+            hardware: ["数字电路设计", "嵌入式系统"]
+        },
+        certifications: [
             {
-                title: "国家奖学金",
-                organization: "中华人民共和国教育部",
-                year: "2023.12",
-                description: "获得该项国家级最高荣誉。"
+                title: "基本信息技术工程师",
+                organization: "日本信息处理推进机构（IPA）",
+                year: "2026.02"
             },
             {
-                title: "上海交通大学优秀毕业生",
-                organization: "上海交通大学",
-                year: "2023.12",
-                description: "表彰在校期间在学术研究与社会实践中的突出表现。"
+                title: "TOEIC",
+                organization: "ETS",
+                year: "2024.09",
+                description: "805 / 1000"
             },
             {
-                title: "中国图象图形学学会优秀硕士学位论文激励计划提名",
-                organization: "中国图象图形学学会",
-                year: "2024.11",
-                description: ""
-            },
-            {
-                title: "上海市计算机学会优秀硕士学位论文奖",
-                organization: "上海市计算机学会",
-                year: "2025.04",
-                description: ""
+                title: "日语能力考试 N2",
+                organization: "日本国际交流基金会",
+                year: "2019.07",
+                description: "166 / 180"
             }
-        ]
+        ],
+        researchInterests: ["边缘人工智能", "机器人学习", "强化学习", "模仿学习", "具身智能", "人体/人脸姿态估计", "模型优化", "TensorRT 加速", "工业人工智能", "异常检测"]
     },
-    
+
     // 英文数据
     en: {
         personal: {
-            name: "Wang Yue",
-            title: "", // Original: "AI Engineer / Researcher" (restore this string to bring it back)
-            bio: "I am currently a Ph.D. student, with a research interest in Embodied AI. I received my Master's degree in Artificial Intelligence from Shanghai Jiao Tong University. I previously worked as an Engineer at Huawei, focusing on inference engine development and model performance tuning based on Ascend hardware. I have published several top-tier AI conference papers, with a total of 575 citations (h-index: 5). I am dedicated to exploring and designing foundation models and agent systems that are more efficient, hardware-friendly, and highly generalizable.",
+            name: "Zhiyi Zhang",
+            title: "Edge AI Engineer",
+            bio: "I am currently working as an Edge AI Engineer at Azbil Corporation in Japan. My work focuses on deploying and optimizing AI algorithms on edge devices, including human sensing, pose estimation, robotics, anomaly detection, and embedded intelligence systems. I have experience in reinforcement learning, imitation learning, model acceleration, and sim-to-real deployment using ROS2 and Isaac Sim. My goal is to bridge AI algorithms and real-world industrial applications by developing efficient, reliable, and deployable intelligent systems.",
             avatar: "images/avatar.jpg",
-            email: "nomewang@outlook.com",
-            github: "https://github.com/nomewang",
-            googleScholar: "https://scholar.google.com/citations?user=kxpuv3YAAAAJ&hl=en"
+            email: "zhiyizhang1999@outlook.com",
+            github: "",
+            linkedin: "www.linkedin.com/in/zhiyi-zhang-464780279"
         },
         education: [
             {
-                degree: "Ph.D. Student in Computer Science and Technology",
-                institution: "Tsinghua University",
-                year: "2026.08 - Present",
-                description: "Research Area: Embodied AI."
-            },
-            {
-                degree: "Master of Artificial Intelligence",
+                degree: "Master of Electronic Information",
                 institution: "Shanghai Jiao Tong University",
                 year: "2021.09 - 2024.03",
-                description: "Research Area: Multimodal Learning, Parameter-Efficient Fine-Tuning."
+                description: ""
             },
             {
-                degree: "Bachelor of Geographic Information Science",
-                institution: "Sun Yat-Sen University",
+                degree: "Bachelor of Electronic Information Engineering",
+                institution: "Jilin University",
                 year: "2017.09 - 2021.06",
-                description: ""
+                description: "Japanese Track"
             }
+
         ],
         experience: [
             {
-                role: "Engineer",
-                company: "Huawei",
-                year: "2024.04 - 2026.06",
+                role: "Edge AI, Physical AI Engineer",
+                company: "Azbil Corporation",
+                year: "2024.04 - Present",
                 achievements: [
-                    "Responsible for the development and performance optimization of a large model inference engine based on Ascend NPU. As a Module Design Engineer (MDE), led and participated in the design and development of multiple core competitive features.",
-                    "Launched a parallel reasoning solution for large-scale AI server clusters, combining various parallel strategies (DP/EP/TP/Partial-TP/CP) to fully utilize compute, memory, and multi-GPU communication bandwidth, ultimately optimizing inference throughput and latency.",
-                    "Led the deployment and deep performance optimization of multiple advanced Attention architectures (e.g., MLA, DSA, NSA, GQA) on Ascend hardware, significantly improving the inference efficiency of mainstream open-source LLMs."
-                ]
-            },
-            {
-                role: "Algorithm Intern",
-                company: "Tencent",
-                year: "2022.01 - 2023.01",
-                achievements: [
-                    "Conducted cutting-edge algorithm research in industrial visual inspection and facial representation learning. Proposed a multimodal hybrid fusion framework and a high-quality facial representation method, with results published in CVPR 2023 and ACM MM 2023. Successfully applied algorithms to commercial projects, producing 2 top-tier conference papers and 2 patents."
+                    "Develop AI algorithms for edge devices and industrial intelligent systems.",
+                    "Design and deploy reinforcement learning and imitation learning solutions for low-cost robotic platforms.",
+                    "Conduct industrial data analysis and anomaly detection projects.",
+                    "Optimize deep learning models for real-time inference on resource-constrained hardware."
                 ]
             }
         ],
-        publications: [
+        projects: [
             {
-                title: "Multimodal industrial anomaly detection via hybrid fusion",
-                authors: "Y Wang, J Peng, J Zhang, R Yi, Y Wang, C Wang",
-                venue: "Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, 2023",
-                link: "https://openaccess.thecvf.com/content/CVPR2023/html/Wang_Multimodal_Industrial_Anomaly_Detection_via_Hybrid_Fusion_CVPR_2023_paper.html",
-                pdf: "#"
+                title: "Human Sensing System Development",
+                year: "2024.12 - 2025.11",
+                description: [
+                    "Built a custom dataset for pose detection.",
+                    "Accelerated inference speed by 66.6% through TensorRT optimization.",
+                    "Reduced false detection rate by 12.9% compared with YOLO-based solutions.",
+                    "Successfully deployed and validated the system at Azbil Fujisawa Technology Center.",
+                    "Implemented automated HVAC control integration."
+                ]
             },
+
             {
-                title: "M3dm-nr: Rgb-3d noisy-resistant industrial anomaly detection via multimodal denoising",
-                authors: "C Wang, H Zhu, J Peng, Y Wang, R Yi, Y Wu, L Ma, J Zhang",
-                venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2025",
-                link: "https://ieeexplore.ieee.org/document/10834789/",
-                pdf: "#"
+                title: "Low-Cost Robot AI Development",
+                year: "2025.04 - Present",
+                description: [
+                    "Developed imitation learning and reinforcement learning pipelines using Isaac Sim, Isaac Lab, and ROS2.",
+                    "Achieved 95% success rate in electronic component sorting.",
+                    "Performed sim-to-real transfer for robot manipulation tasks.",
+                    "Successfully deployed trained policies on real robot systems."
+                ]
             },
+
             {
-                title: "Toward high quality facial representation learning",
-                authors: "Y Wang, J Peng, J Zhang, R Yi, L Liu, Y Wang, C Wang",
-                venue: "Proceedings of the 31st ACM International Conference on Multimedia, 2023",
-                link: "https://dl.acm.org/doi/abs/10.1145/3581783.3611843",
-                pdf: "#",
-                code: "https://github.com/nomewang/MCF"
-            },
-            {
-                title: "Ctlgan: Few-shot artistic portraits generation with contrastive transfer learning",
-                authors: "Y Wang, R Yi, L Li, Y Tai, C Wang, L Ma",
-                venue: "arXiv preprint arXiv:2203.08612, 2022",
-                link: "https://arxiv.org/abs/2203.08612",
-                pdf: "#"
-            },
-            {
-                title: "Dropout mixture low-rank adaptation for visual parameters-efficient fine-tuning",
-                authors: "Z Fang, Y Wang, R Yi, L Ma",
-                venue: "European Conference on Computer Vision, 2024",
-                link: "https://link.springer.com/chapter/10.1007/978-3-031-72995-9_22",
-                pdf: "#"
-            },
-            {
-                title: "AttentionPainter: an efficient and adaptive stroke predictor for scene painting",
-                authors: "Y Tang, Y Wang, T Hu, R Yi, X Tan, L Ma, YK Lai, PL Rosin",
-                venue: "IEEE Transactions on Visualization and Computer Graphics, 2025",
-                link: "https://ieeexplore.ieee.org/document/10834790",
-                pdf: "#"
+                title: "Industrial Anomaly Detection",
+                year: "2026.01 - Present",
+                description: [
+                    "Developed lightweight anomaly detection models on die-casting manufacturing data.",
+                    "Optimized models for edge deployment.",
+                    "Analyzed feature relationships between model outputs and manufacturing processes."
+                ]
             }
         ],
-        awards: [
+        skills: {
+            languages: [
+                "Japanese",
+                "English",
+                "Chinese"
+            ],
+
+            programming: [
+                "Python",
+                "C#",
+                "Embedded C"
+            ],
+
+            frameworks: [
+                "PyTorch",
+                "TensorFlow",
+                "ONNX Runtime",
+                "TensorRT"
+            ],
+
+            robotics: [
+                "ROS2",
+                "Isaac Sim",
+                "Isaac Lab"
+            ],
+
+            tools: [
+                "Linux",
+                "Git",
+                "Image Processing"
+            ],
+
+            hardware: [
+                "Digital Circuit Design",
+                "Embedded Systems"
+            ]
+        },
+        certifications: [
             {
-                title: "China National Scholarship",
-                organization: "Ministry of Education of the People's Republic of China",
-                year: "2023.12",
-                description: ""
+                title: "Fundamental Information Technology Engineer",
+                organization: "IPA Japan",
+                year: "2026.02"
             },
             {
-                title: "Outstanding Graduate of Shanghai Jiao Tong University",
-                organization: "Shanghai Jiao Tong University",
-                year: "2023.12",
-                description: ""
+                title: "TOEIC",
+                organization: "ETS",
+                year: "2024.09",
+                description: "805 / 1000"
             },
             {
-                title: "Nomination for Master's Degree Thesis Incentive Program of Chinese Society of Image and Graphics",
-                organization: "Chinese Society of Image and Graphics",
-                year: "2024.11",
-                description: ""
-            },
-            {
-                title: "Shanghai Computer Society Outstanding Master's Degree Thesis Award",
-                organization: "Shanghai Computer Society",
-                year: "2025.04",
-                description: ""
+                title: "JLPT N2",
+                organization: "Japan Foundation",
+                year: "2019.07",
+                description: "166 / 180"
             }
+        ],
+        researchInterests: [
+            "Edge AI",
+            "Robot Learning",
+            "Reinforcement Learning",
+            "Imitation Learning",
+            "Embodied Intelligence",
+            "Human Pose/Face Estimation",
+            "Model Optimization",
+            "TensorRT Acceleration",
+            "Industrial AI",
+            "Anomaly Detection"
         ]
     },
 
@@ -253,29 +248,31 @@ window.portfolioData = {
             nav_about: "关于我",
             nav_education: "教育背景",
             nav_experience: "工作经历",
-            nav_publications: "学术研究",
-            nav_awards: "个人荣誉",
+            nav_projects: "项目经历",
+            nav_skills: "专业技能",
+            nav_certifications: "证书",
+            nav_interests: "研究兴趣",
             title_education: "教育背景",
             title_experience: "工作经历",
-            title_publications: "学术研究",
-            title_awards: "个人荣誉",
-            btn_link: "链接",
-            btn_pdf: "PDF",
-            btn_code: "代码"
+            title_projects: "项目经历",
+            title_skills: "专业技能",
+            title_certifications: "证书",
+            title_interests: "研究兴趣"
         },
         en: {
             nav_about: "About Me",
             nav_education: "Education",
             nav_experience: "Experience",
-            nav_publications: "Publications",
-            nav_awards: "Awards",
+            nav_projects: "Projects",
+            nav_skills: "Skills",
+            nav_certifications: "Certifications",
+            nav_interests: "Research",
             title_education: "Education",
             title_experience: "Experience",
-            title_publications: "Publications",
-            title_awards: "Honors & Awards",
-            btn_link: "Link",
-            btn_pdf: "PDF",
-            btn_code: "Code"
+            title_projects: "Projects",
+            title_skills: "Skills",
+            title_certifications: "Certifications",
+            title_interests: "Research Interests"
         }
     }
 };

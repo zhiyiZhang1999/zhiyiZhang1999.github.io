@@ -5,9 +5,9 @@ window.portfolioData = {
             name: "Zhiyi Zhang",
             title: "边缘 AI 工程师",
             bio: "我目前在日本阿自倍尔株式会社担任边缘 AI 工程师，专注于在边缘设备上部署和优化人工智能算法，涉及人体感知、姿态估计、机器人、异常检测及嵌入式智能系统。我具备强化学习、模仿学习、模型加速以及基于 ROS2 和 Isaac Sim 的仿真到现实部署经验。我致力于连接人工智能算法与真实工业应用，开发高效、可靠且可部署的智能系统。",
-            avatar: "images/avatar.jpg",
+            avatar: "images/avatar.jpeg",
             email: "zhiyizhang1999@outlook.com",
-            github: "",
+            github: "https://zhiyizhang.github.io/",
             linkedin: "www.linkedin.com/in/zhiyi-zhang-464780279"
         },
         education: [
@@ -105,9 +105,9 @@ window.portfolioData = {
             name: "Zhiyi Zhang",
             title: "Edge AI Engineer",
             bio: "I am currently working as an Edge AI Engineer at Azbil Corporation in Japan. My work focuses on deploying and optimizing AI algorithms on edge devices, including human sensing, pose estimation, robotics, anomaly detection, and embedded intelligence systems. I have experience in reinforcement learning, imitation learning, model acceleration, and sim-to-real deployment using ROS2 and Isaac Sim. My goal is to bridge AI algorithms and real-world industrial applications by developing efficient, reliable, and deployable intelligent systems.",
-            avatar: "images/avatar.jpg",
+            avatar: "images/avatar.jpeg",
             email: "zhiyizhang1999@outlook.com",
-            github: "",
+            github: "https://zhiyizhang.github.io/",
             linkedin: "www.linkedin.com/in/zhiyi-zhang-464780279"
         },
         education: [

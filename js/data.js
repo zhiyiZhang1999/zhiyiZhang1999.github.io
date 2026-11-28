@@ -101,7 +101,7 @@ window.portfolioData = {
                 description: "163 / 180"
             }
         ],
-        researchInterests: ["边缘人工智能", "机器人学习", "强化学习", "模仿学习", "具身智能", "人体/人脸姿态估计", "模型优化", "TensorRT 加速", "工业人工智能", "异常检测"]
+        researchInterests: ["边缘 AI、工业 AI", "机器人学习（强化学习、模仿学习）", "具身智能（Physical AI）", "人体与面部姿态估计", "模型优化", "TensorRT 加速", "异常检测"]
     },
 
     // 英文数据
@@ -239,15 +239,12 @@ window.portfolioData = {
             }
         ],
         researchInterests: [
-            "Edge AI",
-            "Robot Learning",
-            "Reinforcement Learning",
-            "Imitation Learning",
-            "Embodied Intelligence",
-            "Human Pose/Face Estimation",
+            "Edge AI and Industrial AI",
+            "Robot Learning (Reinforcement Learning, Imitation Learning)",
+            "Physical AI",
+            "Human Pose and Face Estimation",
             "Model Optimization",
             "TensorRT Acceleration",
-            "Industrial AI",
             "Anomaly Detection"
         ]
     },
@@ -352,7 +349,7 @@ window.portfolioData = {
                 description: "163 / 180"
             }
         ],
-        researchInterests: ["エッジAI", "ロボット学習", "強化学習", "模倣学習", "身体性知能", "人体・顔の姿勢推定", "モデル最適化", "TensorRT高速化", "産業AI", "異常検知"]
+        researchInterests: ["エッジAI、産業AI", "ロボット学習（強化学習・模倣学習）", "フィジカルAI", "人体・顔の姿勢推定", "モデル最適化", "TensorRT高速化", "異常検知"]
     },
 
     // 静态多语言配置 (UI文字)
@@ -385,7 +382,7 @@ window.portfolioData = {
             title_projects: "プロジェクト",
             title_skills: "スキル",
             title_certifications: "資格",
-            title_interests: "研究分野"
+            title_interests: "興味分野"
         },
         en: {
             nav_about: "About Me",

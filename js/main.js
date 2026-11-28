@@ -1,8 +1,9 @@
 document.addEventListener('DOMContentLoaded', () => {
     const fullData = window.portfolioData;
-    let currentLang = localStorage.getItem('portfolio_lang') || 'en';
-    const langToggleBtn = document.getElementById('lang-toggle');
-    const langLabel = document.getElementById('lang-label');
+    const languages = ['zh', 'en', 'ja'];
+    const storedLang = localStorage.getItem('portfolio_lang');
+    let currentLang = languages.includes(storedLang) ? storedLang : 'en';
+    const langSelector = document.getElementById('lang-toggle');
 
     function renderTimelineItem(container, title, year, institution, details = []) {
         const div = document.createElement('div');
@@ -38,8 +39,8 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        langLabel.textContent = lang === 'zh' ? 'EN' : '中';
-        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        langSelector.value = lang;
+        document.documentElement.lang = { zh: 'zh-CN', en: 'en', ja: 'ja' }[lang];
 
         document.getElementById('nav-name').textContent = data.personal.name;
         document.getElementById('hero-name').textContent = data.personal.name;
@@ -96,7 +97,9 @@ document.addEventListener('DOMContentLoaded', () => {
         skillsContainer.innerHTML = '';
         const skillLabels = lang === 'zh'
             ? { languages: "语言", programming: "编程", frameworks: "框架与推理", robotics: "机器人", tools: "工具", hardware: "硬件" }
-            : { languages: "Languages", programming: "Programming", frameworks: "Frameworks & Inference", robotics: "Robotics", tools: "Tools", hardware: "Hardware" };
+            : lang === 'ja'
+                ? { languages: "言語", programming: "プログラミング", frameworks: "フレームワーク・推論", robotics: "ロボティクス", tools: "ツール", hardware: "ハードウェア" }
+                : { languages: "Languages", programming: "Programming", frameworks: "Frameworks & Inference", robotics: "Robotics", tools: "Tools", hardware: "Hardware" };
         Object.entries(data.skills).forEach(([category, skills]) => {
             renderTimelineItem(skillsContainer, skillLabels[category] || category, '', '', skills);
         });
@@ -116,8 +119,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     renderPage(currentLang);
 
-    langToggleBtn.addEventListener('click', () => {
-        currentLang = currentLang === 'zh' ? 'en' : 'zh';
+    langSelector.addEventListener('change', () => {
+        currentLang = langSelector.value;
         localStorage.setItem('portfolio_lang', currentLang);
         renderPage(currentLang);
     });

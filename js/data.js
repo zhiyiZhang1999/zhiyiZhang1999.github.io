@@ -4,7 +4,7 @@ window.portfolioData = {
         personal: {
             name: "张祉燚",
             title: "边缘 AI 工程师",
-            bio: "我目前在日本阿自倍尔株式会社担任边缘 AI 工程师，专注于在边缘设备上部署和优化人工智能算法，涉及人体姿态估计、机器人技术、异常检测（基于图像与时间序列传感器数据）及嵌入式智能系统。我具备强化学习、模仿学习、模型加速以及基于 ROS2 和 Isaac Sim 的仿真到现实部署经验。我致力于连接人工智能算法与真实工业应用，开发高效、可靠且可部署的智能系统。",
+            bio: "我目前在日本阿自倍尔株式会社担任Edge AI 工程师，专注于在边缘设备上部署和优化人工智能算法，涉及人体姿态估计、机器人技术、异常检测（基于图像与时间序列传感器数据）及嵌入式智能系统。我具备强化学习、模仿学习、模型加速以及基于 ROS2 和 Isaac Sim 的仿真到现实部署经验。我致力于连接人工智能算法与真实工业应用，开发高效、可靠且可部署的智能系统。",
             avatar: "images/avatar.jpeg",
             email: "zhiyizhang1999@outlook.com",
             github: "https://github.com/zhiyiZhang1999",
@@ -18,21 +18,21 @@ window.portfolioData = {
                 description: ""
             },
             {
-                degree: "电子信息工程学士",
-                institution: "吉林大学",
-                year: "2017.09 - 2021.06",
-                description: ""
-            },
-            {
                 degree: "日语双学位",
                 institution: "吉林大学",
                 year: "2019.09 - 2021.06",
+                description: ""
+            },
+            {
+                degree: "电子信息工程学士",
+                institution: "吉林大学",
+                year: "2017.09 - 2021.06",
                 description: ""
             }
         ],
         experience: [
             {
-                role: "边缘 AI / 具身智能工程师",
+                role: "Edge AI / Physical AI 工程师",
                 company: "阿自倍尔株式会社",
                 year: "2024.04 - 至今",
                 achievements: [
@@ -45,32 +45,40 @@ window.portfolioData = {
         ],
         projects: [
             {
-                title: "人体感知系统开发",
-                year: "2024.12 - 2025.11",
-                description: [
-                    "构建用于姿态检测的定制数据集。",
-                    "通过 TensorRT 优化将推理速度提升 66.6%。",
-                    "与基于 YOLO 的方案相比，误检率降低 12.9%。",
-                    "在阿自倍尔藤泽技术中心成功部署并验证系统。",
-                    "实现与 HVAC 自动控制系统的集成。"
-                ]
-            },
-            {
-                title: "低成本机器人 AI 验证、开发与部署",
-                year: "2025.04 - 至今",
-                description: [
-                    "基于 Isaac Sim、Isaac Lab 和 ROS2 开发模仿学习与强化学习流程。",
-                    "在电子元件分拣任务中实现 95% 的成功率。",
-                    "针对机器人操作任务开展仿真到现实迁移。",
-                    "成功将训练得到的策略部署至真实机器人系统。"
-                ]
-            },
-            {
                 title: "工业异常检测模型开发",
                 year: "2026.01 - 至今",
                 description: [
-                    "使用时间序列传感器数据和图像数据开发轻量级异常检测模型。",
-                    "针对边缘设备部署优化模型。"
+                    "使用时间序列传感器数据开发轻量级异常检测模型。",
+                    "在小数据集上实现了NG的召回率100%，相比于之前的算法提升了9.1%",
+                    "针对边缘设备部署优化模型，实现了在无GPU环境下的高效推理。",
+                ]
+            },
+            {
+                title: "Physical AI的验证、开发与部署",
+                year: "2025.04 - 至今",
+                description: [
+                    "基于 Isaac Sim、Isaac Lab 和 ROS2 进行模仿学习与强化学习模型的训练与验证。",
+                    "构建模仿学习用的数据集，在电子元件分拣任务中实现 95% 的成功率。",
+                    "将强化学习结果迁移到机械臂上进行验证，针对现实世界与仿真环境的差异进行了优化。",
+                ]
+            },
+            {
+                title: "SUCS Prototype开发",
+                year: "2025.04 - 2025.11",
+                description: [
+                    "按照 SUCS 指南进行硬件电路设计。",
+                    "开发Prototype并部署至公司内部生产工程，实现生产流程可视化。"
+                ]
+            },
+            {
+                title: "人体感知系统开发",
+                year: "2024.12 - 2025.11",
+                description: [
+                    "通过RGB相机来进行3D人体姿态检测并估算运动量，并根据实时计算的整体运动量来进行空调温度调节。",
+                    "构建用于姿态检测的定制数据集。",
+                    "通过 TensorRT 优化将推理速度提升 66.6%。",
+                    "与基于 YOLO 的方案相比，误检率降低 12.9%。",
+                    "实现与阿自倍尔的建筑智能系统 savic-net 自动控制系统的集成，并在阿自倍尔藤泽技术中心成功部署并验证系统。"
                 ]
             }
         ],
@@ -78,8 +86,8 @@ window.portfolioData = {
             languages: ["日语", "英语", "中文"],
             programming: ["Python", "C#", "嵌入式 C"],
             frameworks: ["PyTorch", "TensorFlow", "ONNX Runtime", "TensorRT"],
-            robotics: ["ROS2", "Isaac Sim", "Isaac Lab"],
-            tools: ["Linux", "Git", "图像处理"],
+            robotics: ["ROS2", "NVIDIA Isaac Sim, Isaac Lab"],
+            tools: ["Linux", "Git"],
             hardware: ["数字电路设计", "嵌入式系统"]
         },
         certifications: [
@@ -101,7 +109,14 @@ window.portfolioData = {
                 description: "163 / 180"
             }
         ],
-        researchInterests: ["边缘 AI、工业 AI", "机器人学习（强化学习、模仿学习）", "具身智能（Physical AI）", "人体与面部姿态估计", "模型优化", "TensorRT 加速", "异常检测"]
+        researchInterests: [
+            "边缘 AI、工业 AI",
+            "具身智能（Physical AI）、机器人学习（强化学习、模仿学习）",
+            "模型优化、TensorRT 加速",
+            "3D 与 2D 人体及人脸姿态估计",
+            "异常检测"
+        ],
+        personalInterests: ["音乐", "吉他", "贝斯", "胶卷相机"]
     },
 
     // 英文数据
@@ -123,17 +138,18 @@ window.portfolioData = {
                 description: ""
             },
             {
+                degree: "Japanese(Dual Degree)",
+                institution: "Jilin University",
+                year: "2019.09 - 2021.06",
+                description: ""
+            },
+            {
                 degree: "Bachelor of Electronic Information Engineering",
                 institution: "Jilin University",
                 year: "2017.09 - 2021.06",
                 description: ""
             },
-            {
-                degree: "Japanese(Dual Degree)",
-                institution: "Jilin University",
-                year: "2019.09 - 2021.06",
-                description: ""
-            }
+
 
         ],
         experience: [
@@ -151,34 +167,41 @@ window.portfolioData = {
         ],
         projects: [
             {
-                title: "Human Sensing System Development",
-                year: "2024.12 - 2025.11",
-                description: [
-                    "Built a custom dataset for pose detection.",
-                    "Accelerated inference speed by 66.6% through TensorRT optimization.",
-                    "Reduced false detection rate by 12.9% compared with YOLO-based solutions.",
-                    "Successfully deployed and validated the system at Azbil Fujisawa Technology Center.",
-                    "Implemented automated HVAC control integration."
-                ]
-            },
-
-            {
-                title: "Validation, Development, and Deployment of Low-Cost Robot AI",
-                year: "2025.04 - Present",
-                description: [
-                    "Developed imitation learning and reinforcement learning pipelines using Isaac Sim, Isaac Lab, and ROS2.",
-                    "Achieved 95% success rate in electronic component sorting.",
-                    "Performed sim-to-real transfer for robot manipulation tasks.",
-                    "Successfully deployed trained policies on real robot systems."
-                ]
-            },
-
-            {
                 title: "Industrial Anomaly Detection Model Development",
                 year: "2026.01 - Present",
                 description: [
-                    "Developed lightweight anomaly detection models using time-series sensor and image data.",
-                    "Optimized models for edge deployment."
+                    "Developed a lightweight anomaly detection model using time-series sensor data.",
+                    "Achieved 100% recall for NG samples on a small dataset, a 9.1% improvement over the previous algorithm.",
+                    "Optimized the model for edge deployment, enabling efficient inference without a GPU."
+                ]
+            },
+
+            {
+                title: "Validation, Development, and Deployment of Physical AI",
+                year: "2025.04 - Present",
+                description: [
+                    "Trained and validated imitation and reinforcement learning models using Isaac Sim, Isaac Lab, and ROS2.",
+                    "Built an imitation-learning dataset and achieved a 95% success rate in electronic component sorting.",
+                    "Transferred reinforcement-learning results to a robotic arm for validation and optimized for sim-to-real differences."
+                ]
+            },
+            {
+                title: "SUCS Prototype Development",
+                year: "2025.04 - 2025.11",
+                description: [
+                    "Designed hardware circuits in compliance with SUCS guidelines.",
+                    "Developed a prototype and deployed it on an internal production line, enabling process visualization."
+                ]
+            },
+            {
+                title: "Human Sensing System Development",
+                year: "2024.12 - 2025.11",
+                description: [
+                    "Used an RGB camera for 3D human pose and activity estimation, adjusting HVAC temperature based on real-time aggregate activity.",
+                    "Built a custom dataset for pose detection.",
+                    "Accelerated inference by 66.6% through TensorRT optimization.",
+                    "Reduced the false positive rate by 12.9% compared with YOLO-based solutions.",
+                    "Integrated with azbil building automation system savic-net and deployed and validated the system at Azbil Fujisawa Technology Center."
                 ]
             }
         ],
@@ -204,14 +227,12 @@ window.portfolioData = {
 
             robotics: [
                 "ROS2",
-                "Isaac Sim",
-                "Isaac Lab"
+                "NVIDIA Isaac Sim, Isaac Lab"
             ],
 
             tools: [
                 "Linux",
-                "Git",
-                "Image Processing"
+                "Git"
             ],
 
             hardware: [
@@ -239,14 +260,13 @@ window.portfolioData = {
             }
         ],
         researchInterests: [
-            "Edge AI and Industrial AI",
-            "Robot Learning (Reinforcement Learning, Imitation Learning)",
-            "Physical AI",
-            "Human Pose and Face Estimation",
-            "Model Optimization",
-            "TensorRT Acceleration",
+            "Edge AI, Industrial AI",
+            "Physical AI, Robot Learning (Reinforcement Learning, Imitation Learning)",
+            "Model Optimization, TensorRT Acceleration",
+            "3D and 2D Human Pose and Face Estimation",
             "Anomaly Detection"
-        ]
+        ],
+        personalInterests: ["Music", "Guitar", "Bass", "Film Camera"]
     },
     ja: {
         personal: {
@@ -266,15 +286,15 @@ window.portfolioData = {
                 description: ""
             },
             {
-                degree: "電子情報工学学士",
-                institution: "吉林大学",
-                year: "2017.09 - 2021.06",
-                description: ""
-            },
-            {
                 degree: "日本語ダブルディグリー",
                 institution: "吉林大学",
                 year: "2019.09 - 2021.06",
+                description: ""
+            },
+            {
+                degree: "電子情報工学学士",
+                institution: "吉林大学",
+                year: "2017.09 - 2021.06",
                 description: ""
             }
         ],
@@ -293,32 +313,40 @@ window.portfolioData = {
         ],
         projects: [
             {
-                title: "人センシングシステム開発",
-                year: "2024.12 - 2025.11",
-                description: [
-                    "姿勢検出用の独自データセットを構築。",
-                    "TensorRTによる最適化で推論速度を66.6%向上。",
-                    "YOLOベースの手法と比較して誤検出率を12.9%低減。",
-                    "アズビル藤沢テクノセンターにシステムを導入し、検証を完了。",
-                    "HVAC自動制御との連携を実装。"
-                ]
-            },
-            {
-                title: "低コストロボットAIの検証・開発・導入",
-                year: "2025.04 - 現在",
-                description: [
-                    "Isaac Sim、Isaac Lab、ROS2を用いた模倣学習・強化学習パイプラインを開発。",
-                    "電子部品の仕分けタスクで成功率95%を達成。",
-                    "ロボット操作タスクにおけるSim-to-Real転移を実施。",
-                    "学習済みポリシーを実機ロボットシステムに導入。"
-                ]
-            },
-            {
                 title: "産業用異常検知モデル開発",
                 year: "2026.01 - 現在",
                 description: [
-                    "時系列センサデータや画像データを用いた軽量な異常検知モデルを開発。",
-                    "エッジデバイスへの導入に向けてモデルを最適化。",
+                    "時系列センサデータを用いた軽量な異常検知モデルを開発。",
+                    "小規模データセットでNGサンプルの再現率100%を達成し、従来アルゴリズムから9.1%改善。",
+                    "エッジデバイス向けに最適化し、GPUなしで効率的な推論を実現。"
+                ]
+            },
+            {
+                title: "フィジカルAIの検証・開発・導入",
+                year: "2025.04 - 現在",
+                description: [
+                    "Isaac Sim、Isaac Lab、ROS2を用いて模倣学習・強化学習モデルを学習・検証。",
+                    "模倣学習用データセットを構築し、電子部品の仕分けタスクで成功率95%を達成。",
+                    "強化学習の結果をロボットアームに転移して検証し、シミュレーションと実環境の差異に合わせて最適化。"
+                ]
+            },
+            {
+                title: "SUCSプロトタイプ開発",
+                year: "2025.04 - 2025.11",
+                description: [
+                    "SUCSのガイドラインに準拠したハードウェア回路を設計。",
+                    "プロトタイプを開発して社内生産ラインに導入し、工程の可視化を実現。"
+                ]
+            },
+            {
+                title: "人センシングシステム開発",
+                year: "2024.12 - 2025.11",
+                description: [
+                    "RGBカメラで3D人体姿勢と活動量を推定し、リアルタイムの全体活動量に応じて空調温度を調整。",
+                    "姿勢検出用の独自データセットを構築。",
+                    "TensorRTによる最適化で推論速度を66.6%向上。",
+                    "YOLOベースの手法と比較して誤検出率を12.9%低減。",
+                    "アズビルのビルディングオートメーションシステムsavic-netと連携し、アズビル藤沢テクノセンターで導入・検証。"
                 ]
             }
         ],
@@ -326,7 +354,7 @@ window.portfolioData = {
             languages: ["日本語", "英語", "中国語"],
             programming: ["Python", "C#", "組込みC"],
             frameworks: ["PyTorch", "TensorFlow", "ONNX Runtime", "TensorRT"],
-            robotics: ["ROS2", "Isaac Sim", "Isaac Lab"],
+            robotics: ["ROS2", "NVIDIA Isaac Sim, Isaac Lab"],
             tools: ["Linux", "Git", "画像処理"],
             hardware: ["デジタル回路設計", "組込みシステム"]
         },
@@ -349,7 +377,14 @@ window.portfolioData = {
                 description: "163 / 180"
             }
         ],
-        researchInterests: ["エッジAI、産業AI", "ロボット学習（強化学習・模倣学習）", "フィジカルAI", "人体・顔の姿勢推定", "モデル最適化", "TensorRT高速化", "異常検知"]
+        researchInterests: [
+            "エッジAI・産業用AI",
+            "フィジカルAI・ロボット学習（強化学習・模倣学習）",
+            "モデル最適化・TensorRT高速化",
+            "3D・2D人体および顔の姿勢推定",
+            "異常検知"
+        ],
+        personalInterests: ["音楽", "ギター", "ベース", "フィルムカメラ"]
     },
 
     // 静态多语言配置 (UI文字)
@@ -362,12 +397,14 @@ window.portfolioData = {
             nav_skills: "专业技能",
             nav_certifications: "证书",
             nav_interests: "研究兴趣",
+            nav_personal_interests: "个人兴趣",
             title_education: "教育背景",
             title_experience: "工作经历",
             title_projects: "项目经历",
             title_skills: "专业技能",
             title_certifications: "证书",
-            title_interests: "研究兴趣"
+            title_interests: "研究兴趣",
+            title_personal_interests: "个人兴趣"
         },
         ja: {
             nav_about: "プロフィール",
@@ -377,12 +414,14 @@ window.portfolioData = {
             nav_skills: "スキル",
             nav_certifications: "資格",
             nav_interests: "研究分野",
+            nav_personal_interests: "趣味",
             title_education: "学歴",
             title_experience: "職務経歴",
             title_projects: "プロジェクト",
             title_skills: "スキル",
             title_certifications: "資格",
-            title_interests: "興味分野"
+            title_interests: "興味分野",
+            title_personal_interests: "趣味"
         },
         en: {
             nav_about: "About Me",
@@ -392,12 +431,14 @@ window.portfolioData = {
             nav_skills: "Skills",
             nav_certifications: "Certifications",
             nav_interests: "Research",
+            nav_personal_interests: "Interests",
             title_education: "Education",
             title_experience: "Experience",
             title_projects: "Projects",
             title_skills: "Skills",
             title_certifications: "Certifications",
-            title_interests: "Research Interests"
+            title_interests: "Research Interests",
+            title_personal_interests: "Personal Interests"
         }
     }
 };

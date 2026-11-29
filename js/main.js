@@ -115,6 +115,10 @@ document.addEventListener('DOMContentLoaded', () => {
         data.researchInterests.forEach(interest => {
             renderTimelineItem(interestsContainer, interest);
         });
+
+        const personalInterestsContainer = document.getElementById('personal-interests-list');
+        const personalInterestSeparator = lang === 'zh' ? '、' : lang === 'ja' ? '・' : ', ';
+        personalInterestsContainer.textContent = data.personalInterests.join(personalInterestSeparator);
     }
 
     renderPage(currentLang);

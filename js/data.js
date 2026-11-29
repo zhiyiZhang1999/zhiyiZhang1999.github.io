@@ -12,7 +12,7 @@ window.portfolioData = {
         },
         education: [
             {
-                degree: "电子信息硕士",
+                degree: "电子信息硕士(Multimodal AI, Computer Animation, Computer Graphics)",
                 institution: "上海交通大学",
                 year: "2021.09 - 2024.03",
                 description: ""
@@ -31,6 +31,15 @@ window.portfolioData = {
             },
 
         ],
+        thesis: {
+            title: "基于多模态情感识别的角色面部动画驱动系统",
+            year: "2024.03",
+            description: [
+                "融合视频与音频中的内容和情感信息，通过特征解耦与基于Transformer的跨模态后期融合预测BLENDSHAPE参数，驱动角色面部动画。",
+                "在RAVDESS数据集上进行验证的情感分类准确率为57%，较EMOCA的52%提高了5%，唇读字符错误率(CER)较MeshTalk的85.7降低了18.4%。",
+                "进一步验证了动画在采用兼容BlendShape定义的不同角色间的迁移效果。"
+            ]
+        },
         experience: [
             {
                 role: "Edge AI / Physical AI 工程师",
@@ -133,7 +142,7 @@ window.portfolioData = {
         },
         education: [
             {
-                degree: "Master of Electronic Information",
+                degree: "Master of Electronic Information (Multimodal AI, Computer Animation, Computer Graphics)",
                 institution: "Shanghai Jiao Tong University",
                 year: "2021.09 - 2024.03",
                 description: ""
@@ -151,6 +160,15 @@ window.portfolioData = {
                 description: ""
             },
         ],
+        thesis: {
+            title: "Character Facial Animation Driving System Based on Multimodal Emotion Recognition",
+            year: "2024.03",
+            description: [
+                "Combines visual and audio content and emotion features, using feature disentanglement and Transformer-based cross-modal late fusion to predict BLENDSHAPE parameters for facial animation.",
+                "On the RAVDESS dataset, emotion classification accuracy reached 57%, 5 percentage points higher than EMOCA (52%), and character error rate (CER) decreased by 18.4% compared to MeshTalk (85.7).",
+                "Further validates animation transfer across characters with compatible BlendShape definitions."
+            ]
+        },
         experience: [
             {
                 role: "Edge AI, Physical AI Engineer",
@@ -279,7 +297,7 @@ window.portfolioData = {
         },
         education: [
             {
-                degree: "電子情報修士",
+                degree: "電子情報修士（マルチモーダルAI、コンピュータアニメーション、コンピュータグラフィックス）",
                 institution: "上海交通大学",
                 year: "2021.09 - 2024.03",
                 description: ""
@@ -298,6 +316,15 @@ window.portfolioData = {
             },
 
         ],
+        thesis: {
+            title: "マルチモーダル感情認識に基づくキャラクター顔アニメーション駆動システム",
+            year: "2024.03",
+            description: [
+                "映像と音声の内容・感情情報を統合し、特徴の分離とTransformerベースのクロスモーダル後期融合によりBLENDSHAPEパラメータを予測して、顔アニメーションを駆動。",
+                "RAVDESSデータセットで検証の結果、感情分類精度は57%に達し、EMOCA(52%)から5ポイント向上、文字誤り率(CER)はMeshTalk(85.7)から18.4%低減。",
+                "さらに、互換性のあるBlendShape定義を持つ異なるキャラクター間でのアニメーション転移も検証。"
+            ]
+        },
         experience: [
             {
                 role: "エッジAI・フィジカルAIエンジニア",
@@ -392,6 +419,7 @@ window.portfolioData = {
         zh: {
             nav_about: "About Me",
             nav_education: "教育背景",
+            nav_thesis: "硕士论文",
             nav_experience: "工作经历",
             nav_projects: "项目经历",
             nav_skills: "专业技能",
@@ -399,6 +427,7 @@ window.portfolioData = {
             nav_interests: "研究兴趣",
             nav_personal_interests: "个人兴趣",
             title_education: "教育背景",
+            title_thesis: "硕士论文",
             title_experience: "工作经历",
             title_projects: "项目经历",
             title_skills: "专业技能",
@@ -409,6 +438,7 @@ window.portfolioData = {
         ja: {
             nav_about: "プロフィール",
             nav_education: "学歴",
+            nav_thesis: "修士論文",
             nav_experience: "職務経歴",
             nav_projects: "プロジェクト",
             nav_skills: "スキル",
@@ -416,6 +446,7 @@ window.portfolioData = {
             nav_interests: "研究分野",
             nav_personal_interests: "趣味",
             title_education: "学歴",
+            title_thesis: "修士論文",
             title_experience: "職務経歴",
             title_projects: "プロジェクト",
             title_skills: "スキル",
@@ -426,6 +457,7 @@ window.portfolioData = {
         en: {
             nav_about: "About Me",
             nav_education: "Education",
+            nav_thesis: "Master's Thesis",
             nav_experience: "Experience",
             nav_projects: "Projects",
             nav_skills: "Skills",
@@ -433,6 +465,7 @@ window.portfolioData = {
             nav_interests: "Research",
             nav_personal_interests: "Interests",
             title_education: "Education",
+            title_thesis: "Master's Thesis",
             title_experience: "Experience",
             title_projects: "Projects",
             title_skills: "Skills",

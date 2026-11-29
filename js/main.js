@@ -81,6 +81,10 @@ document.addEventListener('DOMContentLoaded', () => {
             renderTimelineItem(educationContainer, item.degree, item.year, item.institution, item.description ? [item.description] : []);
         });
 
+        const thesisContainer = document.getElementById('thesis-list');
+        thesisContainer.innerHTML = '';
+        renderTimelineItem(thesisContainer, data.thesis.title, data.thesis.year, data.thesis.institution, data.thesis.description);
+
         const experienceContainer = document.getElementById('experience-list');
         experienceContainer.innerHTML = '';
         data.experience.forEach(item => {

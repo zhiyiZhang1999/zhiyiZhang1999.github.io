@@ -18,17 +18,18 @@ window.portfolioData = {
                 description: ""
             },
             {
+                degree: "电子信息工程学士",
+                institution: "吉林大学",
+                year: "2017.09 - 2021.06",
+                description: ""
+            },
+            {
                 degree: "日语双学位",
                 institution: "吉林大学",
                 year: "2019.09 - 2021.06",
                 description: ""
             },
-            {
-                degree: "电子信息工程学士",
-                institution: "吉林大学",
-                year: "2017.09 - 2021.06",
-                description: ""
-            }
+
         ],
         experience: [
             {
@@ -138,19 +139,17 @@ window.portfolioData = {
                 description: ""
             },
             {
-                degree: "Japanese(Dual Degree)",
-                institution: "Jilin University",
-                year: "2019.09 - 2021.06",
-                description: ""
-            },
-            {
                 degree: "Bachelor of Electronic Information Engineering",
                 institution: "Jilin University",
                 year: "2017.09 - 2021.06",
                 description: ""
             },
-
-
+            {
+                degree: "Japanese(Dual Degree)",
+                institution: "Jilin University",
+                year: "2019.09 - 2021.06",
+                description: ""
+            },
         ],
         experience: [
             {
@@ -286,17 +285,18 @@ window.portfolioData = {
                 description: ""
             },
             {
+                degree: "電子情報工学学士",
+                institution: "吉林大学",
+                year: "2017.09 - 2021.06",
+                description: ""
+            },
+            {
                 degree: "日本語ダブルディグリー",
                 institution: "吉林大学",
                 year: "2019.09 - 2021.06",
                 description: ""
             },
-            {
-                degree: "電子情報工学学士",
-                institution: "吉林大学",
-                year: "2017.09 - 2021.06",
-                description: ""
-            }
+
         ],
         experience: [
             {

@@ -455,13 +455,13 @@ window.portfolioData = {
             title_personal_interests: "趣味"
         },
         en: {
-            nav_about: "About Me",
+            nav_about: "About",
             nav_education: "Education",
-            nav_thesis: "Master's Thesis",
-            nav_experience: "Experience",
+            nav_thesis: "Thesis",
+            nav_experience: "Work",
             nav_projects: "Projects",
             nav_skills: "Skills",
-            nav_certifications: "Certifications",
+            nav_certifications: "Certs",
             nav_interests: "Research",
             nav_personal_interests: "Interests",
             title_education: "Education",

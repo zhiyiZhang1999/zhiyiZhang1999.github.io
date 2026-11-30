@@ -36,7 +36,7 @@ window.portfolioData = {
             year: "2024.03",
             description: [
                 "融合视频与音频中的内容和情感信息，通过特征解耦与基于Transformer的跨模态后期融合预测BLENDSHAPE参数，驱动角色面部动画。",
-                "在RAVDESS数据集上进行验证的情感分类准确率为57%，较EMOCA的52%提高了5%，唇读字符错误率(CER)较MeshTalk的85.7降低了18.4%。",
+                "在RAVDESS数据集上，情感分类准确率从EMOCA的52%提升至57%；唇读字符错误率（CER）从MeshTalk的85.7降低至69.9。",
                 "进一步验证了动画在采用兼容BlendShape定义的不同角色间的迁移效果。"
             ]
         },
@@ -60,7 +60,7 @@ window.portfolioData = {
                 description: [
                     "使用时间序列传感器数据开发轻量级异常检测模型。",
                     "在小数据集上实现了NG的召回率100%，相比于之前的算法提升了9.1%",
-                    "针对边缘设备部署优化模型，实现了在无GPU环境下的高效推理。",
+                    "优化模型，实现仅使用CPU的边缘设备上的高效推理。",
                 ]
             },
             {
@@ -84,9 +84,9 @@ window.portfolioData = {
                 title: "人体感知系统开发",
                 year: "2024.12 - 2025.11",
                 description: [
-                    "通过RGB相机来进行3D人体姿态检测并估算运动量，并根据实时计算的整体运动量来进行空调温度调节。",
+                    "使用RGB相机进行3D人体姿态估计，并利用姿态数据计算的运动量和追踪数据来进行空调温度的实时调节。",
                     "构建用于姿态检测的定制数据集。",
-                    "通过 TensorRT 优化将推理速度提升 66.6%。",
+                    "通过TensorRT优化将推理速度提升66.6%，在一台Jetson AGX Orin连接两台相机的情况下实现了每台相机10FPS的检测速度。",
                     "与基于 YOLO 的方案相比，误检率降低 12.9%。",
                     "实现与阿自倍尔的建筑智能系统 savic-net 自动控制系统的集成，并在阿自倍尔藤泽技术中心成功部署并验证系统。"
                 ]
@@ -98,7 +98,7 @@ window.portfolioData = {
             frameworks: ["PyTorch", "TensorFlow", "ONNX Runtime", "TensorRT"],
             robotics: ["ROS2", "NVIDIA Isaac Sim, Isaac Lab"],
             tools: ["Linux", "Git"],
-            hardware: ["数字电路设计", "嵌入式系统"]
+            hardware: ["数字电路设计", "嵌入式系统", "NVIDIA Jetson"]
         },
         certifications: [
             {
@@ -165,7 +165,7 @@ window.portfolioData = {
             year: "2024.03",
             description: [
                 "Combines visual and audio content and emotion features, using feature disentanglement and Transformer-based cross-modal late fusion to predict BLENDSHAPE parameters for facial animation.",
-                "On the RAVDESS dataset, emotion classification accuracy reached 57%, 5 percentage points higher than EMOCA (52%), and character error rate (CER) decreased by 18.4% compared to MeshTalk (85.7).",
+                "On the RAVDESS dataset, emotion classification accuracy increased from EMOCA's 52% to 57%. Character Error Rate (CER) decreased from MeshTalk's 85.7 to 69.9.",
                 "Further validates animation transfer across characters with compatible BlendShape definitions."
             ]
         },
@@ -188,8 +188,8 @@ window.portfolioData = {
                 year: "2026.01 - Present",
                 description: [
                     "Developed a lightweight anomaly detection model using time-series sensor data.",
-                    "Achieved 100% recall for NG samples on a small dataset, a 9.1% improvement over the previous algorithm.",
-                    "Optimized the model for edge deployment, enabling efficient inference without a GPU."
+                    "Achieved 100% recall for NG samples on a small dataset, a 9.1% improvement compared with previous algorithm.",
+                    "Optimized the model for efficient inference on CPU-only edge devices."
                 ]
             },
 
@@ -214,9 +214,9 @@ window.portfolioData = {
                 title: "Human Sensing System Development",
                 year: "2024.12 - 2025.11",
                 description: [
-                    "Used an RGB camera for 3D human pose and activity estimation, adjusting HVAC temperature based on real-time aggregate activity.",
+                    "Used an RGB camera to perform 3D human pose estimation and used activity levels and tracking data calculated from pose data to adjust HVAC temperature in real-time.",
                     "Built a custom dataset for pose detection.",
-                    "Accelerated inference by 66.6% through TensorRT optimization.",
+                    "Accelerated inference by 66.6% through TensorRT optimization and achieved 10 FPS per camera with two cameras connected to a single Jetson AGX Orin.",
                     "Reduced the false positive rate by 12.9% compared with YOLO-based solutions.",
                     "Integrated with azbil building automation system savic-net and deployed and validated the system at Azbil Fujisawa Technology Center."
                 ]
@@ -254,7 +254,8 @@ window.portfolioData = {
 
             hardware: [
                 "Digital Circuit Design",
-                "Embedded Systems"
+                "Embedded Systems",
+                "NVIDIA Jetson"
             ]
         },
         certifications: [
@@ -321,7 +322,7 @@ window.portfolioData = {
             year: "2024.03",
             description: [
                 "映像と音声の内容・感情情報を統合し、特徴の分離とTransformerベースのクロスモーダル後期融合によりBLENDSHAPEパラメータを予測して、顔アニメーションを駆動。",
-                "RAVDESSデータセットで検証の結果、感情分類精度は57%に達し、EMOCA(52%)から5ポイント向上、文字誤り率(CER)はMeshTalk(85.7)から18.4%低減。",
+                "RAVDESSデータセットでは、感情分類精度がEMOCAの52%から57%に向上し、文字誤り率（CER）はMeshTalkの85.7から69.9まで低下しました。",
                 "さらに、互換性のあるBlendShape定義を持つ異なるキャラクター間でのアニメーション転移も検証。"
             ]
         },
@@ -345,7 +346,7 @@ window.portfolioData = {
                 description: [
                     "時系列センサデータを用いた軽量な異常検知モデルを開発。",
                     "小規模データセットでNGサンプルの再現率100%を達成し、従来アルゴリズムから9.1%改善。",
-                    "エッジデバイス向けに最適化し、GPUなしで効率的な推論を実現。"
+                    "モデルを最適化し、CPUのみのエッジデバイスで効率的な推論を実現。"
                 ]
             },
             {
@@ -369,9 +370,9 @@ window.portfolioData = {
                 title: "人センシングシステム開発",
                 year: "2024.12 - 2025.11",
                 description: [
-                    "RGBカメラで3D人体姿勢と活動量を推定し、リアルタイムの全体活動量に応じて空調温度を調整。",
+                    "RGBカメラで3D人体姿勢を推定し、姿勢データから算出した活動量と人の追跡データを用いて空調温度を調整。",
                     "姿勢検出用の独自データセットを構築。",
-                    "TensorRTによる最適化で推論速度を66.6%向上。",
+                    "TensorRTによる最適化で推論速度を66.6%向上し、1台のJetson AGX Orinに2台のカメラを接続した環境で、各カメラ10 FPSを達成。",
                     "YOLOベースの手法と比較して誤検出率を12.9%低減。",
                     "アズビルのビルディングオートメーションシステムsavic-netと連携し、アズビル藤沢テクノセンターで導入・検証。"
                 ]
@@ -383,7 +384,7 @@ window.portfolioData = {
             frameworks: ["PyTorch", "TensorFlow", "ONNX Runtime", "TensorRT"],
             robotics: ["ROS2", "NVIDIA Isaac Sim, Isaac Lab"],
             tools: ["Linux", "Git", "画像処理"],
-            hardware: ["デジタル回路設計", "組込みシステム"]
+            hardware: ["デジタル回路設計", "組込みシステム", "NVIDIA Jetson"]
         },
         certifications: [
             {

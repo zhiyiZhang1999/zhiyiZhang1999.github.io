@@ -58,7 +58,7 @@ window.portfolioData = {
                 title: "工业异常检测模型开发",
                 year: "2026.01 - 至今",
                 description: [
-                    "使用时间序列传感器数据开发轻量级异常检测模型。",
+                    "使用时序传感器数据开发轻量级异常检测模型。",
                     "在小数据集上实现了NG的召回率100%，相比于之前的算法提升了9.1%",
                     "优化模型，实现仅使用CPU的边缘设备上的高效推理。",
                 ]
@@ -73,10 +73,10 @@ window.portfolioData = {
                 ]
             },
             {
-                title: "SUCS Prototype开发",
+                title: "IoT系统SUCS Prototype硬件开发",
                 year: "2025.04 - 2025.11",
                 description: [
-                    "按照 SUCS 指南进行硬件电路设计。",
+                    "按照 SUCS设计手册进行数字电路设计。（关于 SUCS：https://www.jisedaisensor.org/sucs/）",
                     "开发Prototype并部署至公司内部生产工程，实现生产流程可视化。"
                 ]
             },
@@ -134,7 +134,7 @@ window.portfolioData = {
         personal: {
             name: "Zhiyi Zhang",
             title: "Edge AI Engineer",
-            bio: "I am currently working as an Edge AI Engineer at Azbil Corporation in Japan. My work focuses on deploying and optimizing AI algorithms on edge devices, including human pose estimation, robotics, anomaly detection based on image and time-series sensor data, and embedded intelligence systems. I have experience in reinforcement learning, imitation learning, model acceleration, and sim-to-real deployment using ROS2 and Isaac Sim. My goal is to bridge AI algorithms and real-world industrial applications by developing efficient, reliable, and deployable intelligent systems.",
+            bio: "I am currently working as an Edge AI Engineer at Azbil Corporation in Japan. My work focuses on deploying and optimizing AI algorithms on edge devices, including human pose estimation, robotics, anomaly detection based on image and time-series sensor data, and embedded intelligence systems. I have experience in reinforcement learning, imitation learning, model acceleration, and sim2real deployment using ROS2 and Isaac Sim. My goal is to bridge AI algorithms and real-world industrial applications by developing efficient, reliable, and deployable intelligent systems.",
             avatar: "images/avatar.jpeg",
             email: "zhiyizhang1999@outlook.com",
             github: "https://github.com/zhiyiZhang1999",
@@ -154,7 +154,7 @@ window.portfolioData = {
                 description: ""
             },
             {
-                degree: "Japanese(Dual Degree)",
+                degree: "Dual Degree in Japanese",
                 institution: "Jilin University",
                 year: "2019.09 - 2021.06",
                 description: ""
@@ -199,14 +199,14 @@ window.portfolioData = {
                 description: [
                     "Trained and validated imitation and reinforcement learning models using Isaac Sim, Isaac Lab, and ROS2.",
                     "Built an imitation-learning dataset and achieved a 95% success rate in electronic component sorting.",
-                    "Transferred reinforcement-learning results to a robotic arm for validation and optimized for sim-to-real differences."
+                    "Transferred reinforcement-learning results to a robotic arm for validation and optimized for sim2real differences."
                 ]
             },
             {
-                title: "SUCS Prototype Development",
+                title: "SUCS IoT Sensing Framework Prototype Hardware Development",
                 year: "2025.04 - 2025.11",
                 description: [
-                    "Designed hardware circuits in compliance with SUCS guidelines.",
+                    "Designed digital circuits in compliance with SUCS guidelines. (About SUCS: https://www.jisedaisensor.org/sucs/)",
                     "Developed a prototype and deployed it on an internal production line, enabling process visualization."
                 ]
             },
@@ -359,10 +359,10 @@ window.portfolioData = {
                 ]
             },
             {
-                title: "SUCSプロトタイプ開発",
+                title: "IoTセンシングのフレームワークSUCSプロトタイプのハードウェア開発",
                 year: "2025.04 - 2025.11",
                 description: [
-                    "SUCSのガイドラインに準拠したハードウェア回路を設計。",
+                    "SUCSのガイドラインに準拠したデジタル回路を設計。(SUCSについて：https://www.jisedaisensor.org/sucs/)",
                     "プロトタイプを開発して社内生産ラインに導入し、工程の可視化を実現。"
                 ]
             },

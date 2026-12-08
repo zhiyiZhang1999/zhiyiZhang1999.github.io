@@ -59,7 +59,7 @@ window.portfolioData = {
                 year: "2026.01 - 至今",
                 description: [
                     "使用时序传感器数据开发轻量级异常检测模型。",
-                    "在小数据集上实现了NG的召回率100%，相比于之前的算法提升了9.1%",
+                    "在小数据集上，相比之前的算法，NG样本的召回率提高了9.1个百分点，精确率提高了1.2个百分点。",
                     "优化模型，实现仅使用CPU的边缘设备上的高效推理。",
                 ]
             },
@@ -110,7 +110,7 @@ window.portfolioData = {
                 title: "TOEIC",
                 organization: "ETS",
                 year: "2024.09",
-                description: "805 / 1000"
+                description: "805 / 990"
             },
             {
                 title: "JLPT N1",
@@ -188,7 +188,7 @@ window.portfolioData = {
                 year: "2026.01 - Present",
                 description: [
                     "Developed a lightweight anomaly detection model using time-series sensor data.",
-                    "Achieved 100% recall for NG samples on a small dataset, a 9.1% improvement compared with previous algorithm.",
+                    "Improved recall and precision for NG samples by 9.1 and 1.2 percentage points, respectively, over the previous algorithm on a small dataset.",
                     "Optimized the model for efficient inference on CPU-only edge devices."
                 ]
             },
@@ -268,7 +268,7 @@ window.portfolioData = {
                 title: "TOEIC",
                 organization: "ETS",
                 year: "2024.09",
-                description: "805 / 1000"
+                description: "805 / 990"
             },
             {
                 title: "JLPT N1",
@@ -345,7 +345,7 @@ window.portfolioData = {
                 year: "2026.01 - 現在",
                 description: [
                     "時系列センサデータを用いた軽量な異常検知モデルを開発。",
-                    "小規模データセットでNGサンプルの再現率100%を達成し、従来アルゴリズムから9.1%改善。",
+                    "小規模データセットで、従来アルゴリズムと比べてNGサンプルの再現率が9.1ポイント、適合率が1.2ポイント向上。",
                     "モデルを最適化し、CPUのみのエッジデバイスで効率的な推論を実現。"
                 ]
             },
@@ -396,7 +396,7 @@ window.portfolioData = {
                 title: "TOEIC",
                 organization: "ETS",
                 year: "2024.09",
-                description: "805 / 1000"
+                description: "805 / 990"
             },
             {
                 title: "日本語能力試験 N1",
